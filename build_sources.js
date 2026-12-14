@@ -22,7 +22,11 @@ const hiddenSources = new Set([
     'pmg201c_true_false_questions',
     'pmg_questions_without_true_false',
     'pru213',
-    'tr_c_nghi_m_mln131_ch_ng_2_3_4_5'
+    'tr_c_nghi_m_mln131_ch_ng_2_3_4_5',
+    'prm393',
+    'prm393_fe',
+    'prm393_flutter_mcq',
+    'prm393_pt1'
 ]);
 
 function parseMarkdown(markdown) {
